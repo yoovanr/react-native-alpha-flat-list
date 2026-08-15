@@ -1,3 +1,5 @@
+
+
 # React Native Alpha Flat List
 
 A simple and fully customizable React Native component that implements Alphabetical List
@@ -5,13 +7,13 @@ A simple and fully customizable React Native component that implements Alphabeti
 ## Getting Started
 
 ```
-$ yarn add react-native-alpha-flat-list
+$ yarn add @yoovanr/react-native-alpha-flat-list
 ```
 
 or
 
 ```
-$ npm install --save react-native-alpha-flat-list
+$ npm install --save @yoovanr/react-native-alpha-flat-list
 ```
 
 ## Example
@@ -20,13 +22,13 @@ $ npm install --save react-native-alpha-flat-list
 
 ## Usage
 
-Import the `AlphaFlatList` component from `react-native-alpha-flat-list` and use it like so:
+Import the `AlphaFlatList` component from `@yoovanr/react-native-alpha-flat-list` and use it like so:
 
 ```jsx
 import React from 'react'
 import { SafeAreaView, View, Text } from 'react-native'
 
-import AlphaFlatList from 'react-native-alpha-flat-list'
+import AlphaFlatList from '@yoovanr/react-native-alpha-flat-list'
 
 const ITEM_HEIGHT = 20
 
